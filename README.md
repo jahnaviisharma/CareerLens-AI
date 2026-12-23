@@ -164,12 +164,6 @@ The platform is intended as a decision-support tool and should not be used as th
 - Larger labelled datasets for matching evaluation.
 - Multi-resume comparison and batch candidate screening.
 
-##  Author
-
-**Kartik Mittal**  
-B.Tech – Metallurgical and Materials Engineering  
-Indian Institute of Technology, Ropar
-
 ---
 
 *CareerLens AI – Making resume evaluation more structured, explainable, and data-driven.*
